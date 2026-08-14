@@ -1,3 +1,5 @@
+
+
 # llamaflutter
 llama2.c made available in Flutter via a Dart FFI Plugin
 
@@ -25,7 +27,7 @@ a specialized package that includes native code directly invoked with Dart FFI.
 
 This template uses the following structure:
 
-* `src`: Contains the native source code, and a CmakeFile.txt file for building
+* `src`: Contains the native source code, and a CMakeLists.txt file for building
   that source code into a dynamic library.
 
 * `lib`: Contains the Dart code that defines the API of the plugin, and which
@@ -102,4 +104,3 @@ For example, see `sumAsync` in `lib/native_add.dart`.
 For help getting started with Flutter, view our
 [online documentation](https://flutter.dev/docs), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
-
